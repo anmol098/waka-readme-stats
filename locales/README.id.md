@@ -604,7 +604,3 @@ Dibuat dengan :heart: dan Python 🐍.
 ## Perkembangan Stargazer dari Waktu ke Waktu
 
 [![Stargazers over time](https://starchart.cc/anmol098/waka-readme-stats.svg)](https://starchart.cc/anmol098/waka-readme-stats)
-
----
-
-*Dokumen ini merupakan terjemahan mesin yang belum ditinjau baris per baris oleh penutur asli. Jika terdapat perbedaan, versi [bahasa Inggris](../README.md) yang berlaku.*
